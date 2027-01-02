@@ -26,7 +26,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
 @WebMvcTest(controllers = GlobalExceptionHandlerTest.TestController.class)
-@Import({GlobalExceptionHandler.class, TraceIdFilter.class})
+@Import({GlobalExceptionHandlerTest.TestController.class, GlobalExceptionHandler.class, TraceIdFilter.class})
 class GlobalExceptionHandlerTest {
 
     @Autowired
